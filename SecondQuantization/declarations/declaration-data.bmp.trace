@@ -1,0 +1,17 @@
+{"synthetic": false,
+ "outputs": null,
+ "log":
+ [{"message": "Documentation indexing", "level": "info"},
+  {"message":
+   ".> /workspace/SecondQuantization/.lake/packages/doc-gen4/.lake/build/bin/doc-gen4 index --build /workspace/SecondQuantization/docbuild/.lake/build",
+   "level": "trace"}],
+ "inputs":
+ [["/workspace/SecondQuantization/.lake/packages/doc-gen4/.lake/build/bin/doc-gen4",
+   "2853500691917298941"],
+  ["<nil>", "1383784361690032856"],
+  ["<collection>",
+   [["/workspace/SecondQuantization/docbuild/.lake/build/doc/SecondQuantization/Basic.html",
+     "1260002419895139625"],
+    ["/workspace/SecondQuantization/docbuild/.lake/build/doc/SecondQuantization.html",
+     "15367638590049117931"]]]],
+ "depHash": "340294269677109007"}
